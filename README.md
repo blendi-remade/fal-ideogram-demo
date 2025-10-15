@@ -39,7 +39,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 1. **Upload a reference image** of your character
 2. **Write a prompt** describing the scene or action
-3. **Click Generate** and wait 30-60 seconds
+3. **Click Generate** and wait 30 seconds
 4. **View your results** - consistent character in a new scene!
 
 ## Tech Stack
